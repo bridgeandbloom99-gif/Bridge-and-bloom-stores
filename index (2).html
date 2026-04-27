@@ -1,0 +1,1779 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bridge & Bloom – Coffrets Cosmétiques Naturels · Bénin</title>
+<!-- ═══════════════════════════════════════════════════════════════
+     © 2025 Bridge & Bloom · Tous droits réservés · Calavi, Bénin
+     Ce code source est protégé par le droit d'auteur.
+     Toute copie, reproduction ou utilisation sans autorisation
+     écrite est strictement interdite et passible de poursuites.
+     Contact : contact@bridgeandbloom.bj
+═══════════════════════════════════════════════════════════════ -->
+<meta name="author" content="Bridge & Bloom – Calavi, Bénin">
+<meta name="copyright" content="© 2025 Bridge & Bloom. Tous droits réservés.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Bridge & Bloom – Coffrets Cosmétiques Naturels">
+<meta property="og:description" content="Coffrets cosmétiques naturels fabriqués à Calavi, Bénin.">
+<meta property="og:url" content="https://alveen476-debug.github.io/Bridge-and-bloom-stores/">
+<meta name="theme-color" content="#2d5a3d">
+<!-- Anti-cache pour empêcher la mise en cache du code source -->
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #f2dbd8;
+    --rose-deep: #e8c4be;
+    --gold: #c9a96e;
+    --gold-light: #e8d5b0;
+    --gold-pale: #f5ede0;
+    --cream: #faf6f1;
+    --white: #fff;
+    --green: #2d5a3d;
+    --green-light: #4a7c5c;
+    --green-pale: #eef4f0;
+    --text: #3a2e28;
+    --text-light: #7a6a60;
+    --border: rgba(201,169,110,0.25);
+    --shadow: 0 20px 60px rgba(45,90,61,0.1);
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+
+  /* ══ PROTECTIONS ANTI-COPIE ══ */
+  body, p, h1, h2, h3, h4, h5, span, div, td, li, a {
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    user-select: none !important;
+  }
+  img {
+    -webkit-user-drag: none !important;
+    user-drag: none !important;
+    pointer-events: none !important;
+  }
+  /* Permettre la sélection uniquement dans les champs de formulaire */
+  input, textarea, select {
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    user-select: text !important;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top:0; width:100%; z-index:100;
+    background: rgba(250,246,241,0.95);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 5%;
+    display: flex; align-items:center; justify-content:space-between;
+    height: 72px;
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.55rem; font-weight:600; color: var(--green);
+    letter-spacing: 0.04em; text-decoration:none;
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display:flex; gap:2.5rem; list-style:none; }
+  .nav-links a {
+    font-size: 0.8rem; letter-spacing:0.12em; text-transform:uppercase;
+    color: var(--text); text-decoration:none; font-weight:400;
+    transition: color 0.3s; position:relative;
+  }
+  .nav-links a::after {
+    content:''; position:absolute; bottom:-4px; left:0;
+    width:0; height:1.5px; background:var(--gold);
+    transition: width 0.3s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover::after { width:100%; }
+  .nav-right { display:flex; align-items:center; gap:1rem; }
+  .nav-cart {
+    position:relative; background:none; border:none;
+    font-size:1.3rem; cursor:pointer; padding:0.3rem;
+  }
+  .cart-count {
+    position:absolute; top:-4px; right:-4px;
+    background:var(--gold); color:#fff;
+    width:18px; height:18px; border-radius:50%;
+    font-size:0.65rem; font-weight:500;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .nav-cta {
+    background: var(--green); color:#fff;
+    border:none; padding: 0.65rem 1.5rem;
+    font-family:'DM Sans',sans-serif; font-size:0.78rem;
+    letter-spacing:0.1em; text-transform:uppercase; cursor:pointer;
+    border-radius:3px; transition: all 0.3s;
+  }
+  .nav-cta:hover { background: var(--gold); transform:translateY(-1px); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--rose) 0%, var(--gold-pale) 50%, var(--cream) 100%);
+    display: flex; align-items:center;
+    padding: 100px 5% 60px;
+    position: relative; overflow:hidden;
+  }
+  .hero::before {
+    content:'';
+    position:absolute; top:-100px; right:-100px;
+    width:700px; height:700px; border-radius:50%;
+    background: radial-gradient(circle, rgba(201,169,110,0.12) 0%, transparent 70%);
+    pointer-events:none;
+  }
+  .hero::after {
+    content:'';
+    position:absolute; bottom:-80px; left:-80px;
+    width:500px; height:500px; border-radius:50%;
+    background: radial-gradient(circle, rgba(242,219,216,0.4) 0%, transparent 70%);
+    pointer-events:none;
+  }
+  .hero-content { max-width:560px; z-index:1; animation: fadeUp 1s ease both; }
+  .hero-badge {
+    display:inline-flex; align-items:center; gap:0.4rem;
+    background: var(--gold-light); color: var(--green);
+    font-size:0.72rem; letter-spacing:0.15em; text-transform:uppercase;
+    padding:0.4rem 1rem; border-radius:2px; margin-bottom:1.5rem;
+    font-weight:500;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    font-weight:300; line-height:1.1;
+    color: var(--text); margin-bottom:1.5rem;
+  }
+  .hero h1 em { font-style:italic; color: var(--green); }
+  .hero p {
+    font-size:1rem; line-height:1.85; color: var(--text-light);
+    margin-bottom:2.5rem; font-weight:300;
+  }
+  .hero-btns { display:flex; gap:1rem; flex-wrap:wrap; }
+  .btn-primary {
+    background: var(--green); color:#fff;
+    padding:0.9rem 2rem; border:none; cursor:pointer;
+    font-family:'DM Sans',sans-serif; font-size:0.82rem;
+    letter-spacing:0.12em; text-transform:uppercase;
+    border-radius:3px; transition: all 0.3s; text-decoration:none;
+    display:inline-block;
+  }
+  .btn-primary:hover { background: var(--gold); transform: translateY(-2px); box-shadow:0 8px 24px rgba(201,169,110,0.4); }
+  .btn-outline {
+    background:transparent; color: var(--green);
+    border:1.5px solid var(--green); padding:0.9rem 2rem; cursor:pointer;
+    font-family:'DM Sans',sans-serif; font-size:0.82rem;
+    letter-spacing:0.12em; text-transform:uppercase;
+    border-radius:3px; transition: all 0.3s; text-decoration:none;
+    display:inline-block;
+  }
+  .btn-outline:hover { background: var(--green); color:#fff; transform: translateY(-2px); }
+  .hero-image {
+    flex:1; display:flex; justify-content:center; align-items:center;
+    z-index:1; animation: fadeIn 1.2s ease both 0.3s;
+  }
+  .hero-mockup {
+    width:400px; height:400px; border-radius:50%;
+    background: linear-gradient(145deg, var(--rose-deep), var(--gold-light));
+    display:flex; align-items:center; justify-content:center;
+    position:relative; box-shadow: 0 40px 100px rgba(201,169,110,0.35);
+  }
+  .hero-mockup .icon { font-size:9rem; }
+  .hero-float {
+    position:absolute; background:#fff;
+    border-radius:12px; padding:0.8rem 1.2rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    font-size:0.8rem; font-weight:500; white-space:nowrap;
+  }
+  .hero-float.f1 { top:20px; right:-30px; color: var(--green); }
+  .hero-float.f2 { bottom:40px; left:-40px; color: var(--gold); }
+  .hero-stats {
+    display:flex; gap:2.5rem; margin-top:2.5rem;
+    padding-top:2rem; border-top:1px solid var(--border);
+  }
+  .stat-item {}
+  .stat-num {
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.8rem; font-weight:600; color:var(--green); line-height:1;
+  }
+  .stat-label { font-size:0.75rem; color:var(--text-light); letter-spacing:0.08em; text-transform:uppercase; margin-top:0.2rem; }
+
+  /* ── SECTIONS LAYOUT ── */
+  section { padding: 90px 5%; }
+  .section-label {
+    font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase;
+    color: var(--gold); font-weight:500; margin-bottom:0.8rem;
+    display:block;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 3.5vw, 3rem); font-weight:300;
+    color: var(--text); line-height:1.2; margin-bottom:1rem;
+  }
+  .section-sub {
+    color: var(--text-light); font-size:0.95rem;
+    line-height:1.85; max-width:500px; font-weight:300;
+  }
+  .section-header { margin-bottom:3.5rem; }
+  .center { text-align:center; }
+  .center .section-sub { margin:0 auto; }
+
+  /* ── PRODUCT CARDS ── */
+  .products-grid {
+    display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap:2rem;
+  }
+  .product-card {
+    background: var(--white);
+    border-radius:6px; overflow:hidden;
+    border:1px solid var(--border);
+    transition: all 0.4s; cursor:pointer;
+    position:relative;
+  }
+  .product-card:hover { transform: translateY(-8px); box-shadow: 0 24px 60px rgba(45,90,61,0.12); }
+  .product-card:hover .product-overlay { opacity:1; }
+  .product-img {
+    height:240px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:5rem; position:relative; overflow:hidden;
+  }
+  .product-img.bg1 { background: linear-gradient(135deg, var(--rose), var(--gold-light)); }
+  .product-img.bg2 { background: linear-gradient(135deg, var(--gold-pale), var(--rose-deep)); }
+  .product-img.bg3 { background: linear-gradient(135deg, #e8f0e8, var(--gold-light)); }
+  .product-img.bg4 { background: linear-gradient(135deg, var(--rose-deep), #d4e8d4); }
+  .product-img.bg5 { background: linear-gradient(135deg, #d4e8f0, var(--rose)); }
+  .product-img.bg6 { background: linear-gradient(135deg, var(--gold-light), #d4f0e8); }
+  .product-overlay {
+    position:absolute; inset:0;
+    background: rgba(45,90,61,0.88);
+    display:flex; align-items:center; justify-content:center;
+    opacity:0; transition:0.4s;
+  }
+  .product-overlay a {
+    color:#fff; border:1.5px solid #fff;
+    padding:0.7rem 1.5rem; font-size:0.78rem;
+    letter-spacing:0.12em; text-transform:uppercase;
+    text-decoration:none; border-radius:3px;
+    transition: all 0.3s;
+  }
+  .product-overlay a:hover { background:#fff; color: var(--green); }
+  .product-badge {
+    position:absolute; top:16px; left:16px;
+    background: var(--gold); color:#fff;
+    font-size:0.62rem; letter-spacing:0.1em; text-transform:uppercase;
+    padding:0.3rem 0.7rem; border-radius:2px;
+  }
+  .product-badge.new { background:var(--green); }
+  .product-badge.promo { background:#c0392b; }
+  .product-info { padding:1.4rem 1.5rem 1.5rem; }
+  .product-info h3 {
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.25rem; font-weight:400; margin-bottom:0.4rem; color:var(--text);
+  }
+  .product-info p { font-size:0.83rem; color:var(--text-light); margin-bottom:1rem; line-height:1.65; }
+  .product-footer { display:flex; justify-content:space-between; align-items:center; }
+  .product-price { font-size:1rem; font-weight:500; color:var(--green); }
+  .add-btn {
+    background:var(--green); color:#fff; border:none;
+    padding:0.5rem 1rem; font-size:0.75rem; letter-spacing:0.08em;
+    text-transform:uppercase; cursor:pointer; border-radius:3px;
+    font-family:'DM Sans',sans-serif; transition:all 0.3s;
+  }
+  .add-btn:hover { background:var(--gold); transform:translateY(-1px); }
+
+  /* ── COFFRETS VEDETTES ── */
+  #coffrets { background: #fff; }
+
+  /* ── POURQUOI ── */
+  #pourquoi { background: var(--green); color:#fff; }
+  #pourquoi .section-label { color: var(--gold-light); }
+  #pourquoi .section-title { color:#fff; }
+  #pourquoi .section-sub { color:rgba(255,255,255,0.7); }
+  .features-grid {
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:2rem; margin-top:3.5rem;
+  }
+  .feature-card {
+    padding:2.2rem; border:1px solid rgba(255,255,255,0.12);
+    border-radius:6px; transition:all 0.3s; text-align:center;
+    background:rgba(255,255,255,0.04);
+  }
+  .feature-card:hover { background:rgba(255,255,255,0.09); transform:translateY(-4px); border-color:rgba(255,255,255,0.25); }
+  .feature-icon { font-size:2.5rem; margin-bottom:1rem; display:block; }
+  .feature-card h3 {
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.4rem; font-weight:400; color:#fff; margin-bottom:0.6rem;
+  }
+  .feature-card p { font-size:0.85rem; color:rgba(255,255,255,0.65); line-height:1.75; }
+
+  /* ── PRODUITS SECTION (NOUVELLE) ── */
+  #produits { background: var(--cream); }
+  .produits-table-wrap {
+    background: #fff;
+    border-radius:8px;
+    border:1px solid var(--border);
+    overflow:hidden;
+    box-shadow: var(--shadow);
+  }
+  .produits-table {
+    width:100%; border-collapse:collapse;
+  }
+  .produits-table thead tr {
+    background: var(--green); color:#fff;
+  }
+  .produits-table thead th {
+    padding:1.1rem 1.5rem;
+    font-family:'DM Sans',sans-serif;
+    font-size:0.72rem; letter-spacing:0.15em; text-transform:uppercase;
+    font-weight:500; text-align:left;
+  }
+  .produits-table thead th:last-child { text-align:right; }
+  .produits-table tbody tr {
+    border-bottom:1px solid rgba(201,169,110,0.15);
+    transition: background 0.2s;
+  }
+  .produits-table tbody tr:last-child { border-bottom:none; }
+  .produits-table tbody tr:hover { background: var(--gold-pale); }
+  .produits-table td {
+    padding:1.2rem 1.5rem; font-size:0.88rem;
+    color:var(--text); vertical-align:middle;
+    line-height:1.55;
+  }
+  .produits-table td:first-child {
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.08rem; font-weight:400; color:var(--text);
+    min-width:200px;
+  }
+  .produits-table td:last-child {
+    text-align:right; white-space:nowrap;
+  }
+  .produit-icon { margin-right:0.6rem; font-size:1.2rem; }
+  .price-tag {
+    display:inline-block;
+    background: var(--green-pale);
+    color:var(--green);
+    font-weight:500; font-family:'DM Sans',sans-serif;
+    padding:0.3rem 0.8rem; border-radius:20px;
+    font-size:0.82rem; letter-spacing:0.02em;
+  }
+  .price-tag.premium { background:var(--gold-light); color:#7a5a20; }
+
+  /* ── PROMO ── */
+  #promo { background: var(--gold-pale); padding:60px 5%; }
+  .promo-banner {
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%);
+    border-radius:10px; padding:3.5rem; display:flex;
+    align-items:center; justify-content:space-between;
+    gap:2rem; flex-wrap:wrap;
+    position:relative; overflow:hidden;
+  }
+  .promo-banner::before {
+    content:'✿';
+    position:absolute; right:5%; top:50%; transform:translateY(-50%);
+    font-size:10rem; opacity:0.06; color:#fff;
+    pointer-events:none;
+  }
+  .promo-text h2 {
+    font-family:'Cormorant Garamond',serif;
+    font-size:2.2rem; font-weight:300; color:#fff; margin-bottom:0.5rem;
+  }
+  .promo-text p { color:rgba(255,255,255,0.75); font-size:0.9rem; line-height:1.7; margin-bottom:1.5rem; }
+  .promo-badge-big {
+    background:var(--gold); color:#fff;
+    padding:1.5rem 2rem; border-radius:6px; text-align:center; min-width:160px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.2);
+  }
+  .promo-badge-big .pct { font-size:2.8rem; font-weight:300; display:block; line-height:1; font-family:'Cormorant Garamond',serif; }
+  .promo-badge-big small { font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; opacity:0.85; }
+
+  /* ── À PROPOS ── */
+  #apropos { background:#fff; }
+  .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; }
+  .about-visual {
+    aspect-ratio:1; background: linear-gradient(145deg, var(--rose), var(--gold-light));
+    border-radius:8px; display:flex; align-items:center; justify-content:center;
+    font-size:10rem; position:relative;
+  }
+  .about-visual::after {
+    content:'';
+    position:absolute; bottom:-20px; right:-20px;
+    width:80%; height:80%; border:2px solid var(--border); border-radius:8px; z-index:-1;
+  }
+  .about-text .section-header { margin-bottom:2rem; }
+  .values-list { list-style:none; margin:2rem 0; }
+  .values-list li {
+    display:flex; gap:1rem; align-items:flex-start;
+    margin-bottom:1.3rem; padding-bottom:1.3rem;
+    border-bottom:1px solid var(--border);
+  }
+  .values-list li:last-child { border-bottom:none; }
+  .val-icon { font-size:1.5rem; flex-shrink:0; margin-top:2px; }
+  .val-content h4 { font-size:0.95rem; font-weight:500; color:var(--text); margin-bottom:0.2rem; }
+  .val-content p { font-size:0.83rem; color:var(--text-light); line-height:1.65; }
+
+  /* ── TEAM ── */
+  .team-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:2rem; margin-top:3.5rem; }
+  .team-card { text-align:center; background:var(--cream); padding:2rem; border-radius:8px; border:1px solid var(--border); transition:all 0.3s; }
+  .team-card:hover { transform:translateY(-4px); box-shadow:var(--shadow); }
+  .team-avatar {
+    width:110px; height:110px; border-radius:50%;
+    margin:0 auto 1rem;
+    display:flex; align-items:center; justify-content:center;
+    font-size:3rem;
+    border:3px solid var(--border);
+  }
+  .team-avatar.a1 { background: linear-gradient(135deg, var(--rose), var(--gold-light)); }
+  .team-avatar.a2 { background: linear-gradient(135deg, var(--gold-light), #d4e8d4); }
+  .team-card h4 { font-family:'Cormorant Garamond',serif; font-size:1.25rem; font-weight:400; color:var(--text); }
+  .team-card .role { font-size:0.75rem; color:var(--gold); letter-spacing:0.1em; text-transform:uppercase; margin:0.3rem 0 0.7rem; display:block; }
+  .team-card p { font-size:0.82rem; color:var(--text-light); line-height:1.65; }
+
+  /* ── BOUTIQUE ── */
+  #boutique { background: var(--green-pale); }
+  .shop-filter { display:flex; gap:0.8rem; margin-bottom:2.5rem; flex-wrap:wrap; }
+  .filter-btn {
+    padding:0.5rem 1.2rem; border:1.5px solid var(--border);
+    background:#fff; cursor:pointer; border-radius:20px;
+    font-family:'DM Sans',sans-serif; font-size:0.78rem;
+    letter-spacing:0.06em; text-transform:uppercase; transition:all 0.3s;
+    color:var(--text-light);
+  }
+  .filter-btn.active, .filter-btn:hover {
+    background:var(--green); color:#fff; border-color:var(--green);
+  }
+
+  /* ── TESTIMONIALS ── */
+  #temoignages { background: var(--text); padding:90px 5%; }
+  #temoignages .section-label { color:var(--gold); }
+  #temoignages .section-title { color:#fff; }
+  .testimonials-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem; margin-top:3rem; }
+  .testi-card {
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1);
+    border-radius:8px; padding:2rem; transition:all 0.3s;
+  }
+  .testi-card:hover { background:rgba(255,255,255,0.1); }
+  .stars { color:var(--gold); font-size:1rem; margin-bottom:0.8rem; letter-spacing:0.1em; }
+  .testi-text { font-size:0.88rem; color:rgba(255,255,255,0.75); line-height:1.75; font-style:italic; margin-bottom:1.2rem; }
+  .testi-author { display:flex; align-items:center; gap:0.8rem; }
+  .testi-avatar { width:42px; height:42px; border-radius:50%; background:linear-gradient(135deg,var(--rose-deep),var(--gold-light)); display:flex; align-items:center; justify-content:center; font-size:1.3rem; }
+  .testi-name { font-size:0.88rem; font-weight:500; color:#fff; }
+  .testi-loc { font-size:0.75rem; color:rgba(255,255,255,0.45); margin-top:1px; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--cream); }
+  .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:5rem; }
+  .contact-info-wrap {}
+  .contact-info-wrap p { color:var(--text-light); font-size:0.9rem; line-height:1.8; margin-bottom:2rem; }
+  .contact-detail { display:flex; gap:1rem; margin-bottom:1.3rem; align-items:center; }
+  .contact-detail .ic {
+    width:40px; height:40px; border-radius:50%;
+    background:var(--green-pale); border:1px solid var(--border);
+    display:flex; align-items:center; justify-content:center;
+    font-size:1rem; flex-shrink:0;
+  }
+  .contact-detail-text { font-size:0.88rem; color:var(--text); }
+  .contact-detail-label { font-size:0.7rem; color:var(--text-light); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:1px; }
+  .contact-form-wrap {
+    background:#fff; border-radius:10px; padding:2.5rem;
+    border:1px solid var(--border); box-shadow:var(--shadow);
+  }
+  .form-title { font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; margin-bottom:1.5rem; color:var(--text); }
+  .contact-form { display:flex; flex-direction:column; gap:1rem; }
+  .form-group input, .form-group textarea, .form-group select {
+    width:100%; padding:0.9rem 1rem;
+    background:var(--cream);
+    border:1.5px solid var(--border);
+    color:var(--text); border-radius:4px;
+    font-family:'DM Sans',sans-serif; font-size:0.9rem;
+    transition: border 0.3s, box-shadow 0.3s; resize:vertical;
+  }
+  .form-group input::placeholder, .form-group textarea::placeholder { color:var(--text-light); }
+  .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+    outline:none; border-color:var(--gold);
+    box-shadow: 0 0 0 3px rgba(201,169,110,0.15);
+  }
+  .form-group { display:flex; flex-direction:column; }
+  .form-row { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+  .submit-btn {
+    background:var(--green); color:#fff; border:none;
+    padding:1rem 2rem; cursor:pointer; border-radius:4px;
+    font-family:'DM Sans',sans-serif; font-size:0.82rem;
+    letter-spacing:0.12em; text-transform:uppercase;
+    transition:all 0.3s; width:100%;
+  }
+  .submit-btn:hover { background:var(--gold); transform:translateY(-2px); box-shadow:0 8px 24px rgba(201,169,110,0.4); }
+
+  /* ── SOCIAL PROOF BAR ── */
+  .trust-bar {
+    background: var(--green-pale);
+    border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+    padding:1.2rem 5%;
+    display:flex; align-items:center; justify-content:center;
+    gap:3rem; flex-wrap:wrap;
+  }
+  .trust-item { display:flex; align-items:center; gap:0.5rem; font-size:0.82rem; color:var(--text-light); }
+  .trust-item strong { color:var(--green); font-weight:500; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #1a1410; color:rgba(255,255,255,0.5);
+    padding:3rem 5%;
+  }
+  .footer-grid {
+    display:grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap:3rem; margin-bottom:3rem;
+  }
+  .footer-brand .logo {
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.4rem; color:rgba(255,255,255,0.85);
+    margin-bottom:0.8rem; display:block;
+  }
+  .footer-brand .logo span { color:var(--gold); }
+  .footer-brand p { font-size:0.82rem; line-height:1.7; color:rgba(255,255,255,0.45); margin-bottom:1.2rem; }
+  .footer-socials { display:flex; gap:0.7rem; }
+  .footer-socials a {
+    width:36px; height:36px; border-radius:50%;
+    background:rgba(255,255,255,0.07);
+    display:flex; align-items:center; justify-content:center;
+    color:rgba(255,255,255,0.5); text-decoration:none;
+    font-size:0.9rem; transition:all 0.3s;
+  }
+  .footer-socials a:hover { background:var(--gold); color:#fff; }
+  .footer-col h5 {
+    font-size:0.72rem; letter-spacing:0.15em; text-transform:uppercase;
+    color:rgba(255,255,255,0.7); margin-bottom:1.2rem; font-weight:500;
+  }
+  .footer-col ul { list-style:none; }
+  .footer-col ul li { margin-bottom:0.7rem; }
+  .footer-col ul li a {
+    font-size:0.82rem; color:rgba(255,255,255,0.4);
+    text-decoration:none; transition:color 0.3s;
+  }
+  .footer-col ul li a:hover { color:var(--gold); }
+  .footer-bottom {
+    border-top:1px solid rgba(255,255,255,0.08);
+    padding-top:1.5rem;
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:1rem;
+  }
+  .footer-bottom p { font-size:0.78rem; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity:0; transform:translateY(30px); }
+    to { opacity:1; transform:translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity:0; } to { opacity:1; }
+  }
+  .reveal {
+    opacity:0; transform:translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity:1; transform:none; }
+
+  /* ── MOBILE ── */
+  @media(max-width:1000px) {
+    .footer-grid { grid-template-columns:1fr 1fr; }
+  }
+  @media(max-width:900px) {
+    .about-grid, .contact-grid { grid-template-columns:1fr; }
+    .about-visual { display:none; }
+    .hero { flex-direction:column; text-align:center; }
+    .hero-btns { justify-content:center; }
+    .hero-image { margin-top:2rem; }
+    .hero-mockup { width:260px; height:260px; }
+    .hero-stats { justify-content:center; }
+    .nav-links { display:none; }
+    .form-row { grid-template-columns:1fr; }
+    .footer-grid { grid-template-columns:1fr; }
+    .produits-table thead th:nth-child(2),
+    .produits-table td:nth-child(2) { display:none; }
+    .trust-bar { gap:1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">Bridge <span>&</span> Bloom</a>
+  <ul class="nav-links">
+    <li><a href="#accueil">Accueil</a></li>
+    <li><a href="#coffrets">Coffrets</a></li>
+    <li><a href="#produits">Produits</a></li>
+    <li><a href="#boutique">Boutique</a></li>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart" id="cartBtn" title="Panier">
+      🛒 <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="nav-cta" onclick="document.getElementById('boutique').scrollIntoView({behavior:'smooth'})">Commander</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="hero-content">
+    <span class="hero-badge">✦ Fabrication Locale · Bénin</span>
+    <h1>Révélez votre<br><em>éclat naturel</em></h1>
+    <p>Découvrez nos coffrets cosmétiques et soins naturels soigneusement sélectionnés. Chaque produit Bridge & Bloom est pensé pour sublimer votre beauté au quotidien avec élégance et douceur.</p>
+    <div class="hero-btns">
+      <a href="#produits" class="btn-primary">Voir nos produits</a>
+      <a href="#apropos" class="btn-outline">Notre histoire</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Naturel</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Produits</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">★ 4.9</div>
+        <div class="stat-label">Note clients</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-mockup">
+      <span class="icon">🌸</span>
+      <div class="hero-float f1">✦ Soins Premium</div>
+      <div class="hero-float f2">🎁 Livraison Calavi</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">🚚 <span><strong>Livraison rapide</strong> à Calavi & Cotonou</span></div>
+  <div class="trust-item">🌿 <span><strong>100% ingrédients</strong> naturels</span></div>
+  <div class="trust-item">📞 <span><strong>Service client</strong> disponible 6j/7</span></div>
+  <div class="trust-item">🔒 <span><strong>Paiement</strong> sécurisé Mobile Money</span></div>
+</div>
+
+<!-- COFFRETS VEDETTES -->
+<section id="coffrets">
+  <div class="section-header center reveal">
+    <span class="section-label">Sélection du moment</span>
+    <h2 class="section-title">Nos Coffrets Vedettes</h2>
+    <p class="section-sub">Des coffrets pensés avec soin pour sublimer votre routine beauté au quotidien.</p>
+  </div>
+  <div class="products-grid">
+    <div class="product-card reveal">
+      <div class="product-img bg1">
+        <span>🌹</span>
+        <div class="product-overlay"><a href="#produits">Acheter maintenant</a></div>
+        <span class="product-badge">Bestseller</span>
+      </div>
+      <div class="product-info">
+        <h3>Coffret Éclat Naturel</h3>
+        <p>Crème hydratante, sérum éclat et baume fondant pour un visage lumineux et doux.</p>
+        <div class="product-footer">
+          <span class="product-price">25 000 FCFA</span>
+          <button class="add-btn" data-name="Coffret Éclat Naturel" data-price="25000">Ajouter</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card reveal">
+      <div class="product-img bg2">
+        <span>🌿</span>
+        <div class="product-overlay"><a href="#produits">Acheter maintenant</a></div>
+        <span class="product-badge new">Nouveau</span>
+      </div>
+      <div class="product-info">
+        <h3>Coffret Bien-Être</h3>
+        <p>Sel de bain, huile relaxante, savon artisanal pour un moment de détente complet.</p>
+        <div class="product-footer">
+          <span class="product-price">28 000 FCFA</span>
+          <button class="add-btn" data-name="Coffret Bien-Être" data-price="28000">Ajouter</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card reveal">
+      <div class="product-img bg3">
+        <span>💆</span>
+        <div class="product-overlay"><a href="#produits">Acheter maintenant</a></div>
+        <span class="product-badge promo">Promo</span>
+      </div>
+      <div class="product-info">
+        <h3>Mini Fer à Lisser</h3>
+        <p>Fer à lisser compact et pratique, idéal pour les voyages ou retouches rapides.</p>
+        <div class="product-footer">
+          <span class="product-price">5 000 FCFA</span>
+          <button class="add-btn" data-name="Mini Fer à Lisser" data-price="5000">Ajouter</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card reveal">
+      <div class="product-img bg4">
+        <span>✨</span>
+        <div class="product-overlay"><a href="#produits">Acheter maintenant</a></div>
+      </div>
+      <div class="product-info">
+        <h3>Sérum Visage Lumière</h3>
+        <p>Sérum concentré à la vitamine C pour un teint uniforme et éclatant.</p>
+        <div class="product-footer">
+          <span class="product-price">12 000 FCFA</span>
+          <button class="add-btn" data-name="Sérum Visage Lumière" data-price="12000">Ajouter</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI NOUS -->
+<section id="pourquoi">
+  <div class="section-header center reveal">
+    <span class="section-label">Nos engagements</span>
+    <h2 class="section-title">Pourquoi nous choisir ?</h2>
+    <p class="section-sub" style="color:rgba(255,255,255,0.7)">Chaque détail est pensé pour vous offrir une expérience beauté d'exception.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <span class="feature-icon">🌿</span>
+      <h3>Produits Naturels</h3>
+      <p>Ingrédients soigneusement sélectionnés, sans produits chimiques agressifs, pour prendre soin de vous en douceur.</p>
+    </div>
+    <div class="feature-card reveal">
+      <span class="feature-icon">🎁</span>
+      <h3>Packaging Élégant</h3>
+      <p>Chaque coffret est emballé avec art. Nos packagings raffinés en font le cadeau idéal pour toutes les occasions.</p>
+    </div>
+    <div class="feature-card reveal">
+      <span class="feature-icon">💛</span>
+      <h3>Qualité Accessible</h3>
+      <p>Des produits haut de gamme à des prix honnêtes. La beauté naturelle ne devrait pas avoir de prix prohibitif.</p>
+    </div>
+    <div class="feature-card reveal">
+      <span class="feature-icon">📍</span>
+      <h3>Fabrication Locale</h3>
+      <p>Fiers de nos racines béninoises. Nos coffrets sont créés à Calavi avec passion et savoir-faire local.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SECTION PRODUITS BRIDGE & BLOOM (NOUVELLE) -->
+<!-- ════════════════════════════════════════════ -->
+<section id="produits">
+  <div class="section-header reveal">
+    <span class="section-label">Catalogue complet</span>
+    <h2 class="section-title">Nos Produits Bridge & Bloom</h2>
+    <p class="section-sub">Tous nos soins et accessoires beauté, soigneusement sélectionnés pour vous. Des prix transparents, des produits authentiques.</p>
+  </div>
+
+  <div class="produits-table-wrap reveal">
+    <table class="produits-table">
+      <thead>
+        <tr>
+          <th>Produit</th>
+          <th>Description</th>
+          <th style="text-align:right">Prix FCFA</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="produit-icon">🎀</span>Nœud/Foulard Coloré</td>
+          <td style="color:var(--text-light)">Nœuds élégants pour cheveux, disponibles en plusieurs couleurs. Parfait pour toutes occasions.</td>
+          <td><span class="price-tag">2 500 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">🛁</span>Éponge de Bain Rose</td>
+          <td style="color:var(--text-light)">Douce éponge en tulle pour un gommage délicat et un moment spa à la maison.</td>
+          <td><span class="price-tag">1 500 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">💆</span>Mini Fer à Lisser</td>
+          <td style="color:var(--text-light)">Fer à lisser compact et pratique, idéal pour les voyages ou retouches rapides.</td>
+          <td><span class="price-tag">5 000 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">🌹</span>Coffret Éclat Naturel</td>
+          <td style="color:var(--text-light)">Crème hydratante, sérum éclat et baume fondant pour un visage lumineux et doux.</td>
+          <td><span class="price-tag premium">25 000 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">✨</span>Sérum Visage Lumière</td>
+          <td style="color:var(--text-light)">Sérum concentré à la vitamine C pour un teint uniforme et éclatant.</td>
+          <td><span class="price-tag">12 000 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">🧴</span>Crème Hydratante Corps</td>
+          <td style="color:var(--text-light)">Soin riche et nourrissant au beurre de karité pour une peau douce et souple.</td>
+          <td><span class="price-tag">8 000 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">💋</span>Baume à Lèvres Naturel</td>
+          <td style="color:var(--text-light)">Protège et hydrate vos lèvres avec des ingrédients 100% naturels.</td>
+          <td><span class="price-tag">2 000 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">🌺</span>Huile Corporelle Relaxante</td>
+          <td style="color:var(--text-light)">Mélange d'huiles végétales pour détendre et nourrir la peau après la douche.</td>
+          <td><span class="price-tag">7 500 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">🌿</span>Coffret Bien-Être</td>
+          <td style="color:var(--text-light)">Sel de bain, huile relaxante, savon artisanal pour un moment de détente complet.</td>
+          <td><span class="price-tag premium">28 000 FCFA</span></td>
+        </tr>
+        <tr>
+          <td><span class="produit-icon">🫧</span>Masque Visage Purifiant</td>
+          <td style="color:var(--text-light)">Masque à l'argile pour nettoyer et resserrer les pores.</td>
+          <td><span class="price-tag">6 000 FCFA</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CTA sous le tableau -->
+  <div style="text-align:center; margin-top:2.5rem;" class="reveal">
+    <p style="color:var(--text-light); font-size:0.9rem; margin-bottom:1.2rem;">Commandez directement via WhatsApp ou notre formulaire de contact</p>
+    <a href="https://wa.me/2290197831814?text=Bonjour%20Bridge%20%26%20Bloom%20%F0%9F%8C%B8%20Je%20souhaite%20passer%20une%20commande%20!" target="_blank" class="btn-primary" style="margin-right:1rem">
+      📱 Commander sur WhatsApp
+    </a>
+    <a href="#contact" class="btn-outline">Nous contacter</a>
+  </div>
+</section>
+
+<!-- PROMO -->
+<section id="promo" style="padding:70px 5%;">
+  <div class="reveal">
+    <div class="promo-banner">
+      <div class="promo-text">
+        <h2>🎉 Offre Spéciale Saison</h2>
+        <p>Profitez de nos coffrets saisonniers à prix réduit.<br>Offre limitée — disponible jusqu'à épuisement des stocks.</p>
+        <a href="#produits" class="btn-primary" style="background:#fff;color:var(--green);">Voir les offres</a>
+      </div>
+      <div class="promo-badge-big">
+        <span class="pct">-15%</span>
+        <small>Sur les coffrets<br>du mois</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEMOIGNAGES -->
+<section id="temoignages">
+  <div class="section-header center reveal">
+    <span class="section-label">Avis clients</span>
+    <h2 class="section-title" style="color:#fff;">Ce que disent nos clientes</h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">Le Coffret Éclat Naturel est incroyable ! Ma peau est tellement douce et lumineuse. Je recommande à toutes mes amies.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩🏾</div>
+        <div>
+          <div class="testi-name">Mariam K.</div>
+          <div class="testi-loc">Cotonou, Bénin</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">La livraison a été rapide et le packaging est vraiment élégant. Le sérum visage a transformé mon teint en quelques jours.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩🏽</div>
+        <div>
+          <div class="testi-name">Fatouma D.</div>
+          <div class="testi-loc">Calavi, Bénin</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">J'ai offert le Coffret Bien-Être à ma maman pour son anniversaire. Elle était aux anges ! Produits de qualité supérieure.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩🏿</div>
+        <div>
+          <div class="testi-name">Chidinma O.</div>
+          <div class="testi-loc">Porto-Novo, Bénin</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- À PROPOS -->
+<section id="apropos">
+  <div class="about-grid">
+    <div class="about-visual reveal">🌸</div>
+    <div class="about-text">
+      <div class="section-header reveal">
+        <span class="section-label">Notre histoire</span>
+        <h2 class="section-title">À propos de Bridge & Bloom</h2>
+        <p class="section-sub">Bridge & Bloom est née de la passion pour les produits de beauté de qualité et le désir de partager le meilleur du soin naturel. Nous croyons en des produits élégants, responsables et accessibles. Notre mission est de vous faire sentir bien, chaque jour.</p>
+      </div>
+      <ul class="values-list reveal">
+        <li>
+          <span class="val-icon">⭐</span>
+          <div class="val-content">
+            <h4>Qualité</h4>
+            <p>Chaque produit passe par un contrôle rigoureux avant de rejoindre nos coffrets.</p>
+          </div>
+        </li>
+        <li>
+          <span class="val-icon">🌿</span>
+          <div class="val-content">
+            <h4>Naturel</h4>
+            <p>Nous privilégions des ingrédients d'origine naturelle, respectueux de votre peau.</p>
+          </div>
+        </li>
+        <li>
+          <span class="val-icon">🌍</span>
+          <div class="val-content">
+            <h4>Respect de l'environnement</h4>
+            <p>Nos packagings sont pensés pour réduire notre empreinte écologique.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-header center reveal" style="margin-top:5rem">
+    <span class="section-label">L'équipe</span>
+    <h2 class="section-title">Notre Équipe</h2>
+  </div>
+  <div class="team-grid">
+    <div class="team-card reveal">
+      <div class="team-avatar a1">👩🏽</div>
+      <h4>Amanda</h4>
+      <span class="role">Fondatrice & Directrice</span>
+      <p>Passionnée de beauté naturelle, Amanda a créé Bridge & Bloom pour partager son amour des soins authentiques.</p>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar a2">🧪</div>
+      <h4>L'équipe Formulation</h4>
+      <span class="role">Experts cosmétiques</span>
+      <p>Notre équipe développe et teste chaque produit pour garantir qualité et efficacité sur tous les types de peaux.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOUTIQUE COMPLÈTE -->
+<section id="boutique">
+  <div class="section-header reveal">
+    <span class="section-label">Catalogue boutique</span>
+    <h2 class="section-title">Notre Boutique</h2>
+    <p class="section-sub">Explorez toute notre gamme de coffrets et soins naturels. Filtrez par catégorie.</p>
+  </div>
+  <div class="shop-filter reveal">
+    <button class="filter-btn active" data-filter="all">Tous</button>
+    <button class="filter-btn" data-filter="coffret">Coffrets Cadeaux</button>
+    <button class="filter-btn" data-filter="visage">Soins Visage</button>
+    <button class="filter-btn" data-filter="corps">Soins Corps</button>
+    <button class="filter-btn" data-filter="accessoire">Accessoires</button>
+  </div>
+  <div class="products-grid" id="shopGrid">
+    <div class="product-card reveal" data-cat="coffret">
+      <div class="product-img bg1"><span>🌹</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div><span class="product-badge">Bestseller</span></div>
+      <div class="product-info">
+        <h3>Coffret Éclat Naturel</h3>
+        <p>Rituel complet pour visage et corps — Crème hydratante, Sérum éclat, Baume fondant.</p>
+        <div class="product-footer"><span class="product-price">25 000 FCFA</span><button class="add-btn" data-name="Coffret Éclat Naturel" data-price="25000">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="coffret">
+      <div class="product-img bg2"><span>🧴</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div><span class="product-badge new">Nouveau</span></div>
+      <div class="product-info">
+        <h3>Coffret Bien-Être</h3>
+        <p>Sel de bain, huile relaxante, savon artisanal pour un moment de détente complet.</p>
+        <div class="product-footer"><span class="product-price">28 000 FCFA</span><button class="add-btn" data-name="Coffret Bien-Être" data-price="28000">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="visage">
+      <div class="product-img bg3"><span>✨</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div></div>
+      <div class="product-info">
+        <h3>Sérum Visage Lumière</h3>
+        <p>Sérum concentré à la vitamine C pour un teint uniforme et éclatant.</p>
+        <div class="product-footer"><span class="product-price">12 000 FCFA</span><button class="add-btn" data-name="Sérum Visage Lumière" data-price="12000">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="visage">
+      <div class="product-img bg5"><span>🫧</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div></div>
+      <div class="product-info">
+        <h3>Masque Visage Purifiant</h3>
+        <p>Masque à l'argile pour nettoyer et resserrer les pores.</p>
+        <div class="product-footer"><span class="product-price">6 000 FCFA</span><button class="add-btn" data-name="Masque Visage Purifiant" data-price="6000">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="corps">
+      <div class="product-img bg4"><span>🌺</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div><span class="product-badge promo">Promo</span></div>
+      <div class="product-info">
+        <h3>Crème Hydratante Corps</h3>
+        <p>Soin riche au beurre de karité pour une peau douce et souple.</p>
+        <div class="product-footer"><span class="product-price">8 000 FCFA</span><button class="add-btn" data-name="Crème Hydratante Corps" data-price="8000">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="corps">
+      <div class="product-img bg6"><span>🌿</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div></div>
+      <div class="product-info">
+        <h3>Huile Corporelle Relaxante</h3>
+        <p>Mélange d'huiles végétales pour détendre et nourrir la peau après la douche.</p>
+        <div class="product-footer"><span class="product-price">7 500 FCFA</span><button class="add-btn" data-name="Huile Corporelle Relaxante" data-price="7500">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="accessoire">
+      <div class="product-img bg1" style="background:linear-gradient(135deg,#f9e8f0,#f0d4e8)"><span>🎀</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div></div>
+      <div class="product-info">
+        <h3>Nœud/Foulard Coloré</h3>
+        <p>Nœuds élégants pour cheveux, disponibles en plusieurs couleurs.</p>
+        <div class="product-footer"><span class="product-price">2 500 FCFA</span><button class="add-btn" data-name="Nœud/Foulard Coloré" data-price="2500">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="accessoire">
+      <div class="product-img bg2" style="background:linear-gradient(135deg,#fce4e4,#f9d4e4)"><span>🛁</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div></div>
+      <div class="product-info">
+        <h3>Éponge de Bain Rose</h3>
+        <p>Douce éponge en tulle pour un gommage délicat, moment spa à la maison.</p>
+        <div class="product-footer"><span class="product-price">1 500 FCFA</span><button class="add-btn" data-name="Éponge de Bain Rose" data-price="1500">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="accessoire">
+      <div class="product-img bg3"><span>💆</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div></div>
+      <div class="product-info">
+        <h3>Mini Fer à Lisser</h3>
+        <p>Fer à lisser compact et pratique, idéal pour les voyages ou retouches rapides.</p>
+        <div class="product-footer"><span class="product-price">5 000 FCFA</span><button class="add-btn" data-name="Mini Fer à Lisser" data-price="5000">Ajouter</button></div>
+      </div>
+    </div>
+    <div class="product-card reveal" data-cat="visage">
+      <div class="product-img bg4" style="background:linear-gradient(135deg,#ffe8d4,#f0d4c4)"><span>💋</span><div class="product-overlay"><a href="#produits">Acheter maintenant</a></div></div>
+      <div class="product-info">
+        <h3>Baume à Lèvres Naturel</h3>
+        <p>Protège et hydrate vos lèvres avec des ingrédients 100% naturels.</p>
+        <div class="product-footer"><span class="product-price">2 000 FCFA</span><button class="add-btn" data-name="Baume à Lèvres Naturel" data-price="2000">Ajouter</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="contact-info-wrap reveal">
+      <span class="section-label">Contactez-nous</span>
+      <h2 class="section-title">Parlons beauté ✦</h2>
+      <p>Une question sur nos produits ? Envie d'une commande personnalisée ? Nous sommes là pour vous accompagner.</p>
+      <div class="contact-detail">
+        <div class="ic">📞</div>
+        <div>
+          <div class="contact-detail-label">Téléphone</div>
+          <div class="contact-detail-text">(+229) 01 97 83 18 14</div>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="ic">✉️</div>
+        <div>
+          <div class="contact-detail-label">Email</div>
+          <div class="contact-detail-text">contact@bridgeandbloom.bj</div>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="ic">🌐</div>
+        <div>
+          <div class="contact-detail-label">Site web</div>
+          <div class="contact-detail-text">bridgeandbloom.bj</div>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="ic">📍</div>
+        <div>
+          <div class="contact-detail-label">Adresse</div>
+          <div class="contact-detail-text">Calavi, Bénin</div>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="ic">🕐</div>
+        <div>
+          <div class="contact-detail-label">Disponibilité</div>
+          <div class="contact-detail-text">Lun–Sam · 8h00 – 19h00</div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="contact-form-wrap">
+        <h3 class="form-title">Envoyez-nous un message</h3>
+        <div class="contact-form">
+          <!-- Champ honeypot anti-spam (caché) -->
+          <div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true">
+            <input type="text" name="website" tabindex="-1" autocomplete="off" id="honeypot">
+          </div>
+          <div class="form-row">
+            <div class="form-group"><input type="text" id="formPrenom" placeholder="Votre prénom"></div>
+            <div class="form-group"><input type="text" id="formNom" placeholder="Votre nom"></div>
+          </div>
+          <div class="form-group"><input type="email" id="formEmail" placeholder="Votre email"></div>
+          <div class="form-group"><input type="tel" id="formTel" placeholder="Votre téléphone (WhatsApp)"></div>
+          <div class="form-group">
+            <select id="formObjet">
+              <option value="" disabled selected>Objet du message</option>
+              <option>Commande d'un produit</option>
+              <option>Coffret personnalisé</option>
+              <option>Information produit</option>
+              <option>Livraison & suivi</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group"><textarea id="formMessage" rows="5" placeholder="Votre message..."></textarea></div>
+          <button class="submit-btn" id="submitBtn">Envoyer via WhatsApp ✦</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">Bridge <span>&</span> Bloom</span>
+      <p>Beauté naturelle, bien-être authentique. Fabriqué avec amour à Calavi, Bénin. Chaque produit est une invitation à prendre soin de vous.</p>
+      <div class="footer-socials">
+        <a href="#" title="Facebook">📘</a>
+        <a href="#" title="Instagram">📸</a>
+        <a href="#" title="WhatsApp">📱</a>
+        <a href="#" title="TikTok">🎵</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Navigation</h5>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#coffrets">Coffrets</a></li>
+        <li><a href="#produits">Produits</a></li>
+        <li><a href="#boutique">Boutique</a></li>
+        <li><a href="#apropos">À propos</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Produits</h5>
+      <ul>
+        <li><a href="#boutique">Coffrets Cadeaux</a></li>
+        <li><a href="#boutique">Soins Visage</a></li>
+        <li><a href="#boutique">Soins Corps</a></li>
+        <li><a href="#boutique">Accessoires</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Infos</h5>
+      <ul>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#">Livraison</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Politique de retour</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Bridge & Bloom · Tous droits réservés · Calavi, Bénin</p>
+    <p>
+      <a href="#" onclick="document.getElementById('modal-mentions').style.display='flex'" style="color:var(--gold);text-decoration:none;margin-right:1rem;">Mentions légales</a>
+      <a href="#" onclick="document.getElementById('modal-confidentialite').style.display='flex'" style="color:var(--gold);text-decoration:none;">Politique de confidentialité</a>
+    </p>
+    <p>Beauté Naturelle · Bien-Être · Authenticité</p>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- MODAL MENTIONS LÉGALES -->
+<div id="modal-mentions" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;align-items:center;justify-content:center;padding:1rem;">
+  <div style="background:#fff;border-radius:10px;max-width:680px;width:100%;max-height:85vh;overflow-y:auto;padding:2.5rem;position:relative;">
+    <button onclick="document.getElementById('modal-mentions').style.display='none'" style="position:absolute;top:1rem;right:1rem;background:#2d5a3d;color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:1.1rem;cursor:pointer;">✕</button>
+    <h2 style="font-family:'Cormorant Garamond',serif;color:#2d5a3d;margin-bottom:1.5rem;font-size:1.8rem;">Mentions Légales</h2>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">1. Éditeur du site</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;margin-bottom:1.2rem;">Le site <strong>Bridge & Bloom</strong> est édité par Amanda, entreprise individuelle basée à Calavi, Bénin.<br>Email : contact@bridgeandbloom.bj · Tél : (+229) 01 97 83 18 14</p>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">2. Propriété intellectuelle</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;margin-bottom:1.2rem;">L'ensemble du contenu de ce site (textes, images, logos, design, code) est la propriété exclusive de Bridge & Bloom et est protégé par les lois en vigueur sur la propriété intellectuelle. Toute reproduction, distribution ou utilisation sans autorisation écrite préalable est strictement interdite.</p>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">3. Responsabilité</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;margin-bottom:1.2rem;">Bridge & Bloom s'efforce de fournir des informations exactes et à jour. Cependant, nous ne pouvons garantir l'exactitude ou l'exhaustivité des informations présentes sur le site.</p>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">4. Liens hypertextes</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;margin-bottom:1.2rem;">Bridge & Bloom n'est pas responsable du contenu des sites tiers vers lesquels des liens peuvent pointer.</p>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">5. Droit applicable</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;">Le présent site est soumis au droit béninois. Tout litige sera soumis aux tribunaux compétents de Cotonou, Bénin.</p>
+  </div>
+</div>
+
+<!-- MODAL POLITIQUE DE CONFIDENTIALITÉ -->
+<div id="modal-confidentialite" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;align-items:center;justify-content:center;padding:1rem;">
+  <div style="background:#fff;border-radius:10px;max-width:680px;width:100%;max-height:85vh;overflow-y:auto;padding:2.5rem;position:relative;">
+    <button onclick="document.getElementById('modal-confidentialite').style.display='none'" style="position:absolute;top:1rem;right:1rem;background:#2d5a3d;color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:1.1rem;cursor:pointer;">✕</button>
+    <h2 style="font-family:'Cormorant Garamond',serif;color:#2d5a3d;margin-bottom:1.5rem;font-size:1.8rem;">Politique de Confidentialité</h2>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">1. Collecte des données</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;margin-bottom:1.2rem;">Nous collectons uniquement les données que vous nous fournissez volontairement via notre formulaire de contact (prénom, nom, email, téléphone, message). Ces données sont utilisées uniquement pour répondre à vos demandes.</p>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">2. Utilisation des données</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;margin-bottom:1.2rem;">Vos données personnelles ne sont jamais vendues, louées ou partagées avec des tiers. Elles sont utilisées exclusivement pour la gestion de votre commande et la communication avec vous.</p>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">3. Cookies</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;margin-bottom:1.2rem;">Ce site n'utilise pas de cookies de traçage ou publicitaires. Seuls des cookies techniques essentiels au bon fonctionnement du site peuvent être utilisés.</p>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">4. Vos droits</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;margin-bottom:1.2rem;">Conformément aux lois en vigueur, vous disposez d'un droit d'accès, de rectification et de suppression de vos données personnelles. Pour exercer ces droits, contactez-nous à : contact@bridgeandbloom.bj</p>
+    <h3 style="font-size:1rem;color:#3a2e28;margin-bottom:.5rem;">5. Sécurité</h3>
+    <p style="font-size:.88rem;color:#7a6a60;line-height:1.8;">Nous mettons en œuvre toutes les mesures techniques appropriées pour protéger vos données contre tout accès non autorisé, perte ou altération.</p>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════
+// 🔒 BRIDGE & BLOOM – PROTECTIONS ANTI-PIRATAGE
+// © 2025 Bridge & Bloom · Tous droits réservés
+// ═══════════════════════════════════════════════════
+
+(function() { if (window.top !== window.self) { window.top.location = window.self.location; } })();
+
+document.addEventListener('contextmenu', function(e) { e.preventDefault(); return false; });
+
+document.addEventListener('keydown', function(e) {
+  const blocked = [
+    e.ctrlKey && e.key === 'u',
+    e.ctrlKey && e.key === 's',
+    e.ctrlKey && e.shiftKey && e.key === 'I',
+    e.ctrlKey && e.shiftKey && e.key === 'J',
+    e.ctrlKey && e.shiftKey && e.key === 'C',
+    e.key === 'F12',
+    e.ctrlKey && e.key === 'a' && !['INPUT','TEXTAREA'].includes(e.target.tagName),
+    e.ctrlKey && e.key === 'p',
+  ];
+  if (blocked.some(Boolean)) { e.preventDefault(); e.stopPropagation(); return false; }
+});
+
+document.addEventListener('copy', function(e) {
+  if (!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)) {
+    e.clipboardData.setData('text/plain', '© Bridge & Bloom – Tous droits réservés. Contenu protégé.');
+    e.preventDefault();
+  }
+});
+
+document.addEventListener('cut', function(e) {
+  if (!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)) { e.preventDefault(); }
+});
+
+document.addEventListener('dragstart', function(e) { e.preventDefault(); return false; });
+
+document.addEventListener('selectstart', function(e) {
+  if (!['INPUT','TEXTAREA'].includes(e.target.tagName)) { e.preventDefault(); return false; }
+});
+
+(function() {
+  const wm = document.createElement('div');
+  wm.setAttribute('data-owner', 'Bridge-Bloom-2025-Calavi-Bénin');
+  wm.setAttribute('data-copyright', '©2025-BridgeBloom-AllRightsReserved');
+  wm.style.display = 'none';
+  document.body.appendChild(wm);
+})();
+
+console.log('%c⛔ STOP !', 'color:red;font-size:60px;font-weight:bold;');
+console.log('%c🔒 © 2025 Bridge & Bloom – Tous droits réservés', 'color:#2d5a3d;font-size:18px;font-weight:bold;');
+</script>
+
+<script>
+  // ═══════════════════════════════════════════════════
+  // REVEAL ON SCROLL
+  // ═══════════════════════════════════════════════════
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Filter buttons
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('#shopGrid .product-card').forEach(card => {
+        if (filter === 'all' || card.dataset.cat === filter) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // ═══════════════════════════════════════════════════
+  // 🛒 PANIER WHATSAPP
+  // ═══════════════════════════════════════════════════
+  const WA_NUMBER = '2290197831814';
+  let cart = [];
+
+  function updateCartBadge() {
+    const total = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById('cartCount').textContent = total;
+  }
+
+  function renderCart() {
+    const list = document.getElementById('cartItems');
+    const totalEl = document.getElementById('cartTotal');
+    if (!cart.length) {
+      list.innerHTML = '<p style="text-align:center;color:var(--text-light);padding:2rem 0;">Votre panier est vide 🛍️</p>';
+      totalEl.textContent = '0';
+      return;
+    }
+    list.innerHTML = cart.map((item, idx) => `
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:0.9rem 0;border-bottom:1px solid var(--border);">
+        <div>
+          <div style="font-weight:500;font-size:0.9rem;">${item.name}</div>
+          <div style="font-size:0.78rem;color:var(--text-light);">${item.price.toLocaleString('fr-FR')} FCFA × ${item.qty}</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.7rem;">
+          <span style="font-weight:500;color:var(--green);">${(item.price * item.qty).toLocaleString('fr-FR')} FCFA</span>
+          <button onclick="removeFromCart(${idx})" style="background:none;border:none;color:#c0392b;cursor:pointer;font-size:1.1rem;padding:0.2rem;">✕</button>
+        </div>
+      </div>
+    `).join('');
+    const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+    totalEl.textContent = total.toLocaleString('fr-FR');
+  }
+
+  function removeFromCart(idx) {
+    cart.splice(idx, 1);
+    updateCartBadge();
+    renderCart();
+  }
+
+  document.querySelectorAll('.add-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const name = btn.dataset.name;
+      const price = parseInt(btn.dataset.price);
+      const existing = cart.find(i => i.name === name);
+      if (existing) {
+        existing.qty++;
+      } else {
+        cart.push({ name, price, qty: 1 });
+      }
+      updateCartBadge();
+      const orig = btn.textContent;
+      btn.textContent = '✓ Ajouté !';
+      btn.style.background = 'var(--gold)';
+      setTimeout(() => { btn.textContent = orig; btn.style.background = ''; }, 1600);
+    });
+  });
+
+  document.getElementById('cartBtn').addEventListener('click', () => {
+    renderCart();
+    document.getElementById('cartModal').style.display = 'flex';
+  });
+
+  document.getElementById('closeCart').addEventListener('click', () => {
+    document.getElementById('cartModal').style.display = 'none';
+  });
+
+  document.getElementById('cartModal').addEventListener('click', (e) => {
+    if (e.target === document.getElementById('cartModal')) {
+      document.getElementById('cartModal').style.display = 'none';
+    }
+  });
+
+  document.getElementById('whatsappOrder').addEventListener('click', () => {
+    if (!cart.length) {
+      alert('Votre panier est vide !');
+      return;
+    }
+    const adresse = document.getElementById('deliveryAddress').value.trim();
+    let msg = '🌸 *Nouvelle commande Bridge & Bloom*\n\n';
+    msg += '🛒 *Produits commandés :*\n';
+    cart.forEach(item => {
+      msg += `• ${item.name} × ${item.qty} = ${(item.price * item.qty).toLocaleString('fr-FR')} FCFA\n`;
+    });
+    const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+    msg += `\n💰 *Total : ${total.toLocaleString('fr-FR')} FCFA*`;
+    if (adresse) msg += `\n📍 *Adresse de livraison :* ${adresse}`;
+    msg += '\n\n✅ Merci de confirmer ma commande !';
+    const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+    window.open(url, '_blank');
+  });
+
+  // ═══════════════════════════════════════════════════
+  // 📨 FORMULAIRE → WHATSAPP
+  // ═══════════════════════════════════════════════════
+  (function() {
+    let lastSubmit = 0;
+    const MIN_DELAY = 10000;
+
+    document.getElementById('submitBtn').addEventListener('click', function(e) {
+      const honeypot = document.getElementById('honeypot');
+      if (honeypot && honeypot.value !== '') { e.preventDefault(); return; }
+
+      const now = Date.now();
+      if (now - lastSubmit < MIN_DELAY && lastSubmit !== 0) {
+        e.preventDefault();
+        this.textContent = '⏳ Veuillez patienter...';
+        setTimeout(() => { this.textContent = 'Envoyer via WhatsApp ✦'; }, 3000);
+        return;
+      }
+      lastSubmit = now;
+
+      const prenom = document.getElementById('formPrenom').value.trim();
+      const nom = document.getElementById('formNom').value.trim();
+      const email = document.getElementById('formEmail').value.trim();
+      const tel = document.getElementById('formTel').value.trim();
+      const objet = document.getElementById('formObjet').value;
+      const message = document.getElementById('formMessage').value.trim();
+
+      if (!prenom || !message) {
+        alert('Veuillez remplir au moins votre prénom et votre message.');
+        return;
+      }
+
+      let msg = `🌸 *Message Bridge & Bloom*\n\n`;
+      msg += `👤 *Nom :* ${prenom} ${nom}\n`;
+      if (email) msg += `✉️ *Email :* ${email}\n`;
+      if (tel) msg += `📞 *Téléphone :* ${tel}\n`;
+      if (objet) msg += `📋 *Objet :* ${objet}\n`;
+      msg += `\n💬 *Message :*\n${message}`;
+
+      const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+
+      this.textContent = '✓ Redirection WhatsApp !';
+      this.style.background = 'var(--gold)';
+      setTimeout(() => {
+        this.textContent = 'Envoyer via WhatsApp ✦';
+        this.style.background = '';
+      }, 2500);
+    });
+  })();
+</script>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!-- 🛒 CART MODAL -->
+<!-- ═══════════════════════════════════════════════════ -->
+<div id="cartModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.55);z-index:9998;align-items:flex-start;justify-content:flex-end;padding:1rem;">
+  <div style="background:#fff;width:100%;max-width:440px;border-radius:12px;padding:2rem;margin-top:80px;max-height:85vh;overflow-y:auto;box-shadow:0 30px 80px rgba(0,0,0,0.2);">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--text);">🛍️ Mon Panier</h3>
+      <button id="closeCart" style="background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--text-light);">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div style="margin-top:1.5rem;padding-top:1.2rem;border-top:2px solid var(--border);">
+      <div style="display:flex;justify-content:space-between;font-weight:600;font-size:1.05rem;color:var(--green);margin-bottom:1.2rem;">
+        <span>Total</span>
+        <span><span id="cartTotal">0</span> FCFA</span>
+      </div>
+      <div style="margin-bottom:1rem;">
+        <input id="deliveryAddress" type="text" placeholder="📍 Votre adresse de livraison (optionnel)" style="width:100%;padding:0.8rem 1rem;border:1.5px solid var(--border);border-radius:6px;font-family:'DM Sans',sans-serif;font-size:0.88rem;color:var(--text);background:#faf6f1;">
+      </div>
+      <button id="whatsappOrder" style="width:100%;background:#25D366;color:#fff;border:none;padding:1rem;border-radius:6px;font-family:'DM Sans',sans-serif;font-size:0.88rem;font-weight:500;letter-spacing:0.08em;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:0.5rem;transition:all 0.3s;">
+        📱 Commander via WhatsApp
+      </button>
+      <p style="text-align:center;font-size:0.75rem;color:var(--text-light);margin-top:0.8rem;">Votre commande sera envoyée directement sur WhatsApp</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!-- 🤖 ASSISTANT IA BRIDGE & BLOOM -->
+<!-- ═══════════════════════════════════════════════════ -->
+<style>
+  #ai-bubble {
+    position: fixed; bottom: 28px; right: 28px; z-index: 9997;
+    width: 60px; height: 60px; border-radius: 50%;
+    background: var(--green);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; box-shadow: 0 6px 24px rgba(45,90,61,0.4);
+    transition: all 0.3s; font-size: 1.6rem;
+    border: 3px solid #fff;
+  }
+  #ai-bubble:hover { transform: scale(1.1); background: var(--gold); }
+  #ai-bubble .ai-pulse {
+    position: absolute; top: -4px; right: -4px;
+    width: 16px; height: 16px; background: #25D366;
+    border-radius: 50%; border: 2px solid #fff;
+    animation: pulse-dot 2s infinite;
+  }
+  @keyframes pulse-dot {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.3); opacity: 0.7; }
+  }
+  #ai-chat {
+    position: fixed; bottom: 100px; right: 28px; z-index: 9996;
+    width: 360px; max-height: 520px;
+    background: #fff; border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(45,90,61,0.18);
+    display: none; flex-direction: column;
+    overflow: hidden; border: 1px solid var(--border);
+    animation: chatSlideIn 0.3s ease;
+  }
+  @keyframes chatSlideIn {
+    from { opacity:0; transform:translateY(20px) scale(0.97); }
+    to { opacity:1; transform:translateY(0) scale(1); }
+  }
+  #ai-chat.open { display: flex; }
+  .ai-header {
+    background: var(--green); color: #fff;
+    padding: 1rem 1.2rem; display: flex;
+    align-items: center; gap: 0.8rem;
+  }
+  .ai-avatar {
+    width: 38px; height: 38px; background: rgba(255,255,255,0.15);
+    border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; font-size: 1.2rem; flex-shrink: 0;
+  }
+  .ai-header-text h4 { font-size: 0.92rem; margin-bottom: 0.1rem; }
+  .ai-header-text p { font-size: 0.72rem; opacity: 0.8; }
+  #ai-close {
+    margin-left: auto; background: none; border: none;
+    color: #fff; font-size: 1.2rem; cursor: pointer; opacity: 0.8;
+    padding: 0.3rem;
+  }
+  #ai-close:hover { opacity: 1; }
+  #ai-messages {
+    flex: 1; overflow-y: auto; padding: 1rem;
+    display: flex; flex-direction: column; gap: 0.8rem;
+    background: #faf9f7;
+  }
+  .msg {
+    max-width: 85%; padding: 0.7rem 0.95rem;
+    border-radius: 14px; font-size: 0.85rem; line-height: 1.55;
+    animation: msgIn 0.25s ease;
+  }
+  @keyframes msgIn {
+    from { opacity:0; transform:translateY(8px); }
+    to { opacity:1; transform:translateY(0); }
+  }
+  .msg.bot {
+    background: #fff; color: var(--text);
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    align-self: flex-start;
+  }
+  .msg.user {
+    background: var(--green); color: #fff;
+    border-bottom-right-radius: 4px;
+    align-self: flex-end;
+  }
+  .ai-suggestions {
+    padding: 0.5rem 1rem; display: flex;
+    flex-wrap: wrap; gap: 0.4rem;
+    background: #faf9f7; border-top: 1px solid var(--border);
+  }
+  .ai-chip {
+    background: var(--green-pale); color: var(--green);
+    border: 1px solid rgba(45,90,61,0.2);
+    padding: 0.35rem 0.8rem; border-radius: 20px;
+    font-size: 0.72rem; cursor: pointer;
+    transition: all 0.2s; white-space: nowrap;
+  }
+  .ai-chip:hover { background: var(--green); color: #fff; }
+  #ai-input-row {
+    padding: 0.8rem 1rem; display: flex; gap: 0.6rem;
+    border-top: 1px solid var(--border);
+    background: #fff;
+  }
+  #ai-input {
+    flex: 1; border: 1.5px solid var(--border); border-radius: 25px;
+    padding: 0.6rem 1rem; font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem; color: var(--text); outline: none;
+    transition: border 0.2s;
+  }
+  #ai-input:focus { border-color: var(--green); }
+  #ai-send {
+    width: 38px; height: 38px; background: var(--green);
+    border: none; border-radius: 50%; color: #fff;
+    cursor: pointer; font-size: 1rem; display: flex;
+    align-items: center; justify-content: center;
+    transition: all 0.2s; flex-shrink: 0;
+  }
+  #ai-send:hover { background: var(--gold); }
+  @media(max-width:400px) {
+    #ai-chat { width: calc(100vw - 20px); right: 10px; bottom: 90px; }
+    #ai-bubble { bottom: 16px; right: 16px; }
+  }
+</style>
+
+<!-- Bubble -->
+<div id="ai-bubble" title="Assistante Beauty IA">
+  🌸
+  <div class="ai-pulse"></div>
+</div>
+
+<!-- Chat panel -->
+<div id="ai-chat">
+  <div class="ai-header">
+    <div class="ai-avatar">🌸</div>
+    <div class="ai-header-text">
+      <h4>Bloom Assistant</h4>
+      <p>Conseillère beauté · En ligne</p>
+    </div>
+    <button id="ai-close">✕</button>
+  </div>
+  <div id="ai-messages"></div>
+  <div class="ai-suggestions" id="ai-chips">
+    <span class="ai-chip" onclick="askBot('Voir les produits et prix')">💄 Produits & prix</span>
+    <span class="ai-chip" onclick="askBot('Comment passer commande ?')">🛒 Commander</span>
+    <span class="ai-chip" onclick="askBot('Livraison')">🚚 Livraison</span>
+    <span class="ai-chip" onclick="askBot('Parler à une conseillère')">💬 Conseillère</span>
+  </div>
+  <div id="ai-input-row">
+    <input id="ai-input" type="text" placeholder="Posez votre question..." />
+    <button id="ai-send">➤</button>
+  </div>
+</div>
+
+<script>
+  // ═══════════════════════════════════════════════════
+  // 🤖 AI ASSISTANT – BLOOM CHATBOT
+  // ═══════════════════════════════════════════════════
+  const WA_LINK = 'https://wa.me/2290197831814';
+  const PRODUCTS = [
+    { name: 'Nœud/Foulard Coloré', price: 2500, cat: 'accessoire', desc: 'Nœuds élégants pour cheveux, plusieurs couleurs' },
+    { name: 'Éponge de Bain Rose', price: 1500, cat: 'accessoire', desc: 'Éponge en tulle pour gommage délicat' },
+    { name: 'Mini Fer à Lisser', price: 5000, cat: 'accessoire', desc: 'Fer compact idéal pour voyages' },
+    { name: 'Coffret Éclat Naturel', price: 25000, cat: 'coffret', desc: 'Crème hydratante + sérum éclat + baume fondant' },
+    { name: 'Sérum Visage Lumière', price: 12000, cat: 'visage', desc: 'Sérum vitamine C pour teint uniforme' },
+    { name: 'Crème Hydratante Corps', price: 8000, cat: 'corps', desc: 'Soin karité pour peau douce et souple' },
+    { name: 'Baume à Lèvres Naturel', price: 2000, cat: 'visage', desc: '100% naturel, hydrate et protège' },
+    { name: 'Huile Corporelle Relaxante', price: 7500, cat: 'corps', desc: 'Mélange huiles végétales détendantes' },
+    { name: 'Coffret Bien-Être', price: 28000, cat: 'coffret', desc: 'Sel de bain + huile relaxante + savon artisanal' },
+    { name: 'Masque Visage Purifiant', price: 6000, cat: 'visage', desc: 'Masque argile pour nettoyer les pores' },
+  ];
+
+  function botReply(text, delay = 600) {
+    return new Promise(resolve => {
+      setTimeout(() => {
+        addMsg(text, 'bot');
+        resolve();
+      }, delay);
+    });
+  }
+
+  function addMsg(text, who) {
+    const div = document.createElement('div');
+    div.className = `msg ${who}`;
+    div.innerHTML = text.replace(/\n/g, '<br>');
+    document.getElementById('ai-messages').appendChild(div);
+    document.getElementById('ai-messages').scrollTop = 9999;
+  }
+
+  function getReply(input) {
+    const q = input.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+    // Salutations
+    if (/^(bonjour|salut|bonsoir|hello|hi|slt|bjr|coucou)/.test(q)) {
+      return `Bonjour ! 🌸 Bienvenue chez Bridge & Bloom.\nJe suis votre assistante beauté. Comment puis-je vous aider aujourd'hui ?`;
+    }
+
+    // Prix / produits
+    if (/prix|produit|catalogue|liste|combien|cout|tarif|gamme/.test(q)) {
+      let reply = '✨ *Nos produits et prix :*\n\n';
+      PRODUCTS.forEach(p => {
+        reply += `• ${p.name} — *${p.price.toLocaleString('fr-FR')} FCFA*\n`;
+      });
+      reply += '\n👉 Cliquez sur "Ajouter" sur un produit pour commander !';
+      return reply;
+    }
+
+    // Coffrets
+    if (/coffret|cadeau|kit|box/.test(q)) {
+      return `🎁 *Nos coffrets cadeaux :*\n\n• Coffret Éclat Naturel — 25 000 FCFA\n  Crème hydratante + Sérum éclat + Baume fondant\n\n• Coffret Bien-Être — 28 000 FCFA\n  Sel de bain + Huile relaxante + Savon artisanal\n\nParfaits pour offrir ou se faire plaisir ! 💝\nCliquez "Ajouter" ou commandez via WhatsApp.`;
+    }
+
+    // Visage
+    if (/visage|serum|masque|teint|eclat|pore|peau/.test(q)) {
+      return `✨ *Soins Visage Bridge & Bloom :*\n\n• Sérum Visage Lumière — 12 000 FCFA\n• Masque Visage Purifiant — 6 000 FCFA\n• Baume à Lèvres Naturel — 2 000 FCFA\n\nTous nos produits sont 100% naturels 🌿`;
+    }
+
+    // Corps
+    if (/corps|creme|hydrat|karite|huile|bain|douche/.test(q)) {
+      return `🌺 *Soins Corps :*\n\n• Crème Hydratante Corps — 8 000 FCFA\n• Huile Corporelle Relaxante — 7 500 FCFA\n• Éponge de Bain Rose — 1 500 FCFA\n\nFormulés pour nourrir et protéger votre peau 💛`;
+    }
+
+    // Commande
+    if (/commander|commande|acheter|achat|payer|paiement/.test(q)) {
+      return `🛒 *Pour commander, c'est simple :*\n\n1️⃣ Cliquez sur **"Ajouter"** sur les produits voulus\n2️⃣ Ouvrez le panier 🛒 en haut de la page\n3️⃣ Cliquez **"Commander via WhatsApp"**\n\nVotre commande nous arrive directement sur WhatsApp ! 📱\n\nPaiement accepté : *Mobile Money* (MTN, Moov) & espèces à la livraison.`;
+    }
+
+    // Livraison
+    if (/livraison|livrer|deliver|expedit|delai|zone|lieu/.test(q)) {
+      return `🚚 *Informations livraison :*\n\n📍 Zones couvertes : **Calavi & Cotonou**\n⏱️ Délai : 24h à 48h après confirmation\n💰 Frais de livraison selon votre quartier\n\nPour connaître le tarif exact vers votre adresse, contactez-nous sur WhatsApp ! 📱`;
+    }
+
+    // Paiement
+    if (/moyen|paiement|mobile money|mtn|moov|espece|cash/.test(q)) {
+      return `💳 *Moyens de paiement acceptés :*\n\n✅ MTN Mobile Money\n✅ Moov Money\n✅ Espèces à la livraison\n\nTous les paiements sont sécurisés 🔒`;
+    }
+
+    // Contact / WhatsApp
+    if (/contact|whatsapp|telephone|appel|joindre|parler|conseilere|conseillere|humain/.test(q)) {
+      return `📱 *Parlez à notre conseillère :*\n\n👇 Cliquez pour ouvrir WhatsApp directement :\n<a href="${WA_LINK}" target="_blank" style="color:var(--green);font-weight:600;">💬 Écrire sur WhatsApp</a>\n\nDisponible : *Lun–Sam, 8h00 – 19h00*\n📞 (+229) 01 97 83 18 14`;
+    }
+
+    // Avis / qualité
+    if (/avis|qualite|naturel|ingredient|composition|bio|safe|sante/.test(q)) {
+      return `🌿 *Nos engagements qualité :*\n\n✅ Ingrédients 100% naturels\n✅ Sans produits chimiques agressifs\n✅ Testés et approuvés par nos clientes\n⭐ Note moyenne : 4.9/5\n\n« Le Coffret Éclat Naturel est incroyable ! » — Mariam K., Cotonou`;
+    }
+
+    // Horaires
+    if (/horaire|heure|ouvert|disponible|quand/.test(q)) {
+      return `🕐 *Nos horaires :*\n\nLundi – Samedi : **8h00 – 19h00**\nDimanche : Fermé\n\nVous pouvez nous écrire sur WhatsApp à tout moment, nous répondons dès notre ouverture 📱`;
+    }
+
+    // Défaut
+    return `🌸 Je ne suis pas sûre de comprendre votre question.\n\nJe peux vous aider avec :\n• Nos *produits et prix*\n• Comment *commander*\n• La *livraison*\n• Nos *horaires*\n\nOu parlez directement à notre conseillère :\n<a href="${WA_LINK}" target="_blank" style="color:var(--green);font-weight:600;">💬 WhatsApp</a>`;
+  }
+
+  function askBot(question) {
+    addMsg(question, 'user');
+    document.getElementById('ai-input').value = '';
+    const reply = getReply(question);
+    botReply(reply);
+  }
+
+  document.getElementById('ai-bubble').addEventListener('click', () => {
+    const chat = document.getElementById('ai-chat');
+    if (chat.classList.contains('open')) {
+      chat.classList.remove('open');
+    } else {
+      chat.classList.add('open');
+      if (!document.getElementById('ai-messages').children.length) {
+        setTimeout(() => {
+          addMsg(`Bonjour ! Je suis *Bloom*, votre assistante beauté 🌸\n\nJe peux vous aider à choisir vos produits, passer commande, ou vous informer sur la livraison. Comment puis-je vous aider ?`, 'bot');
+        }, 300);
+      }
+    }
+  });
+
+  document.getElementById('ai-close').addEventListener('click', () => {
+    document.getElementById('ai-chat').classList.remove('open');
+  });
+
+  document.getElementById('ai-send').addEventListener('click', () => {
+    const val = document.getElementById('ai-input').value.trim();
+    if (!val) return;
+    askBot(val);
+  });
+
+  document.getElementById('ai-input').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      const val = e.target.value.trim();
+      if (!val) return;
+      askBot(val);
+    }
+  });
+</script>
+</body>
+</html>
